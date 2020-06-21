@@ -10,4 +10,4 @@ On a scan between 2020-06-04 and 2020-06-17 (with data as of 2020-05-23) these r
 * Number of KNX TP devices found: `6.321` (i.e. the average KNX TP line has 11 devices beneath the controller)
 * Number of KNX TP devices that have authentication key set: `536` (i.e. 8 % of KNX TP devices are protected)
 
-Conclusion: Wordwide we have close to 1.000 exposed KNX installations with about 9.000 unprotected KNX TP devices that could be modified within a simple attack!
+Conclusion: Wordwide we have close to 1.000 exposed KNX installations with about 9.000 unprotected KNX TP devices that could be deleted or re-programmed in an attack.  This attack could be done with the free [ETS5 Demo](https://www.knx.org/knx-de/fuer-fachleute/software/ets-5-professional/index.php). KNX TP devices without protection can be deleted or re-programmed via KNX.
