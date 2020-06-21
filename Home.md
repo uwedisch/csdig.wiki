@@ -2,7 +2,7 @@
 
 [csdig](https://github.com/uwedisch/csdig/), the Control Systems Digger digs into data found on Shodan.
 
-## Research KNXnet/IP (Tunneling) scan results
+## KNXnet/IP (Tunneling) research scan results
 
 On a research scan with [csdig](https://github.com/uwedisch/csdig/) between 2020-06-04 and 2020-06-17 these numbers have been achieved:
 * Number of data sets for search string `knx` returned from Shodan: `937`
