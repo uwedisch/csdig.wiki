@@ -1,1 +1,1 @@
-&copy; 2020 Uwe Disch [CC-BY-SA-4.0](https://choosealicense.com/licenses/cc-by-sa-4.0/)
+[CC-BY-SA-4.0](https://choosealicense.com/licenses/cc-by-sa-4.0/) &copy; 2020 Uwe Disch
