@@ -1,1 +1,1 @@
-License of the [csdig](https://github.com/uwedisch/csdig/) Wiki: [CC-BY-SA-4.0](https://choosealicense.com/licenses/cc-by-sa-4.0/) &dash; &copy; 2020 Uwe Disch
+License of the [csdig](https://github.com/uwedisch/csdig/) wiki: [CC-BY-SA-4.0](https://choosealicense.com/licenses/cc-by-sa-4.0/) &dash; &copy; 2020 Uwe Disch
