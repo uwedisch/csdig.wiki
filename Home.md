@@ -4,7 +4,7 @@ csdig, the Control Systems Digger digs into data found on Shodan.
 
 ## Sample KNXnet/IP (Tunneling) scan results
 
-On a scan between 2020-06-04 and 2020-06-17 (with data as of 2020-05-23) these results have been achieved:
+On a research scan between 2020-06-04 and 2020-06-17 (with data from Shodan search result as of 2020-05-23) these results have been achieved:
 * Number of data sets for search string `knx` returned from Shodan: `937`
 * Number of reachable KNXnet/IP (Tunneling) controllers: `597` (i.e. 64 % use a static IP address)
 * Number of KNX TP devices found: `6.321` (i.e. the average KNX TP line has 11 devices beneath the controller)
