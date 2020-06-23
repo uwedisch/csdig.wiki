@@ -12,4 +12,6 @@ On a research scan with [csdig](https://github.com/uwedisch/csdig/) between 2020
 
 The inital data was a [Shodan](https://www.shodan.io/) search result drawn at 2020-05-23.
 
-Conclusion: Worldwide there are almost 1,000 exposed KNX installations with around 10,000 unprotected KNX-TP devices which can be taken over in the event of an attack.  This attack could be done for example with the free [ETS5 Demo](https://www.knx.org/knx-en/for-professionals/software/ets-5-professional/index.php).  KNX TP devices without protection can be deleted, re-programmed, or a random authentication key set without user intervention.
+Conclusion:
+
+Worldwide there are almost 1,000 exposed KNX installations with around 10,000 unprotected KNX-TP devices which can be taken over in the event of an attack.  This attack could be done for example with the free [ETS5 Demo](https://www.knx.org/knx-en/for-professionals/software/ets-5-professional/index.php).  KNX TP devices without protection can be deleted, re-programmed, or a random authentication key set without user intervention.
